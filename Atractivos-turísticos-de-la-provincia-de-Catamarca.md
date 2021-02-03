@@ -1,0 +1,34 @@
+_**Departamento Capital**_
+* Catedral basílica y santuario de nuestra señora del valle
+* Gruta de la Virgen del valle
+* Casa de la puna
+* Peatonal (microcentro)
+* Dique el jumeal/ mirador
+* Estadio Bicentenario/ Predio Ferial
+* Cines (cinemacenter)/ Cine teatro
+* Plaza "La alameda"
+* Museo Virgen del Valle
+* Camping municipal
+* Pueblo perdido/El calvario
+* Templo y Convento Franciscano San Pedro de Alcántara
+* Templo San Francisco
+
+_**Departamento Valle viejo**_
+* Plaza del Indio
+* Cuesta del portezuelo/ miradores /hostería
+* Plaza/Iglesia de San Isidro/ Ermita
+* Santa cruz/Pueblo antiguo
+
+**Departamento Fray Mamerto Esquiú**
+* Camping Villa las pirquitas
+* Dique Las Pirquitas
+* Camping La Carrera
+* Casa natal Fray Mamerto Esquiú/ Iglesia San José
+* Monumento Fray Mamerto Esquiú/ Lomada sierras del Gracián
+* Pomancillo: primeras civilizaciones
+* La Rokka RestoPub y Casa de Té
+* Laguna Victoria (Collagasta)
+* Santuario del señor de los milagros (La tercena)
+
+
+
