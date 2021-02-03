@@ -30,5 +30,38 @@ _**Departamento Valle viejo**_
 * Laguna Victoria (Collagasta)
 * Santuario del señor de los milagros (La tercena)
 
+_**Ancasti**_
+
+* La Tunita - La candelaria
+* Dique Ipizca
+* Saltos del Este
+* Cumbres Ancasti
+* Anquincila
+* Villa Ancasti
+
+_**Ambato**_
+
+* El Rodeo Villa el Rodeo
+* Cristo Redentor
+* La pelada del Fraile
+* Cerro Manchao
+* Las Juntas 
+* La Puerta
+* Isla Larga
+* Las Piedras Blancas
+* Los Varela
+* Singuil
+* El Bolsón
+
+_**Paclín**_
+
+* La Merced
+* Balcozna
+* San Antonio
+* Dique Sumampa
+* Monte Potrero
+* Amadores
+* Palo Labrado
+
 
 
