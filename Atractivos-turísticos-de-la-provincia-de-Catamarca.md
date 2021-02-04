@@ -63,5 +63,34 @@ _**Paclín**_
 * Amadores
 * Palo Labrado
 
+_**Belén**_
+
+*Monumento Nuestra Sra. de Belén
+*Plaza Olmos y Aguilera
+*Museo Arqueológico Cóndor Huasi
+*Museo rural comunitario Barranca Larga
+*Parroquia nuestra Sra. de Belén
+*Ruinas de el Shincal
+Capilla de Hualfin
+
+**_Poman**_
+
+*Gruta Virgen de Lourdes
+*calvario
+*Quebrada La Aguadita
+*camping PRIVADO el Trébol
+*Vía crucis
+
+**_Santa Marria**_
+
+*Yacimientos Arqueológico Santa María
+*Centro cultural Yokavil
+*Museo Arqueológico Eric Boman
+*Tour industrial (Hilados y bodegas)
+
+
+
+
+
 
 
