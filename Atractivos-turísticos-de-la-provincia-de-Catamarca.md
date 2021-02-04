@@ -65,8 +65,6 @@ _**Paclín**_
 
 _**Belén**_
 
-
-
 * Monumento Nuestra Sra. de Belén
 * Plaza Olmos y Aguilera
 * Museo Arqueológico Cóndor Larga
@@ -76,18 +74,18 @@ _**Belén**_
 
 _**Poman**_
 
-*Gruta Virgen de Lourdes
-*calvario
-*Quebrada La Aguadita
-*camping PRIVADO el Trébol
-*Vía crucis
+* Gruta Virgen de Lourdes
+* calvario
+* Quebrada La Aguadita
+* camping PRIVADO el Trébol
+* Vía crucis
 
 _**Santa Maria**_
 
-*Yacimientos Arqueológico Santa María
-*Centro cultural Yokavil
-*Museo Arqueológico Eric Boman
-*Tour industrial (Hilados y bodegas)
+* Yacimientos Arqueológico Santa María
+* Centro cultural Yokavil
+* Museo Arqueológico Eric Boman
+* Tour industrial (Hilados y bodegas)
 
 
 
