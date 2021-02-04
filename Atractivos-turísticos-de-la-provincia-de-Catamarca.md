@@ -67,11 +67,10 @@ _**Belén**_
 
 *Monumento Nuestra Sra. de Belén
 *Plaza Olmos y Aguilera
-*Museo Arqueológico Cóndor Huasi
-*Museo rural comunitario Barranca Larga
+*Museo Arqueológico Cóndor Larga
 *Parroquia nuestra Sra. de Belén
 *Ruinas de el Shincal
-Capilla de Hualfin
+*-Capilla de Hualfin
 
 **_Poman**_
 
@@ -88,6 +87,7 @@ Capilla de Hualfin
 *Museo Arqueológico Eric Boman
 *Tour industrial (Hilados y bodegas)
 
+# belen
 
 
 
