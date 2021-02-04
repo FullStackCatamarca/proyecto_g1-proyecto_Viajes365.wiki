@@ -65,7 +65,10 @@ _**Paclín**_
 
 _**Belén**_
 
-*Monumento Nuestra Sra. de Belén
+
+
+* Monumento Nuestra Sra. de Belén
+*
 *Plaza Olmos y Aguilera
 *Museo Arqueológico Cóndor Larga
 *Parroquia nuestra Sra. de Belén
