@@ -72,7 +72,7 @@ _**Belén**_
 * Ruinas de el Shincal
 * Capilla de Hualfin
 
-_**Poman**_
+_**Pomán**_
 
 * Gruta Virgen de Lourdes
 * calvario
@@ -80,9 +80,9 @@ _**Poman**_
 * camping PRIVADO el Trébol
 * Vía crucis
 
-_**Santa Maria**_
+_**Santa María**_
 
-* Yacimientos Arqueológico Santa María
+* Yacimiento Arqueológico Santa María
 * Centro cultural Yokavil
 * Museo Arqueológico Eric Boman
 * Tour industrial (Hilados y bodegas)
